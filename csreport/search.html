@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Counter-Strike player profiles and statistics.">
+  <title>Search | CS Reports</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="logo.webp" alt="CS Reports logo"><span>CS Reports</span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="players.html">Players</a></nav>
+  </header>
+  <main>
+    <form class="search" action="search.html" method="get" role="search">
+      <input name="q" type="search" aria-label="Search players" placeholder="Search players..." required>
+      <button type="submit">Search</button>
+    </form>
+    <h1>Search results</h1>
+    <p id="search-summary"></p>
+    <section id="search-results" class="cards" aria-live="polite"></section>
+  </main>
+  <footer>CS Reports | Counter-Strike statistics <span>Demonstration data — not live statistics</span></footer>
+</body>
+</html>
